@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-left">
+                <span><i class="fas fa-university"></i> College Code: STUD-2024</span>
+            </div>
+            <div class="top-right">
+                <a href="#">Student Login</a>
+                <a href="#">Faculty Login</a>
+                <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo-section">
+                <img src="https://via.placeholder.com/100x100.png?text=Logo" alt="College Logo" class="logo">
+                <div class="college-name">
+                    <h1>STUDENT INFORMATION SYSTEM</h1>
+                    <p>Empowering Students with Digital Access</p>
+                </div>
+            </div>
+            <div class="header-extras">
+                <img src="https://via.placeholder.com/60x60.png?text=A+" alt="Grade A">
+                <img src="https://via.placeholder.com/60x60.png?text=ISO" alt="ISO">
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">Profile <i class="fas fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Personal Details</a>
+                        <a href="#">Academic History</a>
+                        <a href="#">Documents</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fas fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Class Schedule</a>
+                        <a href="#">Attendance</a>
+                        <a href="#">Syllabus</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Examinations <i class="fas fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Exam Timetable</a>
+                        <a href="#">Results</a>
+                        <a href="#">Hall Tickets</a>
+                    </div>
+                </li>
+                <li><a href="#">Fee Details</a></li>
+                <li><a href="#">Library</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-slider">
+        <div class="slide active-slide" style="background-image: url('https://via.placeholder.com/1920x600/003366/ffffff?text=Welcome+to+Student+Portal');">
+            <div class="slide-content">
+                <h2>Access Your Information Anytime</h2>
+                <p>Seamless management of academic records.</p>
+            </div>
+        </div>
+        </section>
+
+    <section class="info-section">
+        <div class="container info-grid">
+            
+            <div class="about-box">
+                <h3><i class="fas fa-info-circle"></i> About the Portal</h3>
+                <p>The Student Information System is designed to provide students with a centralized platform to access their academic performance, attendance records, and administrative details. This system ensures transparency and quick access to vital resources.</p>
+                <button class="btn-primary">Read More</button>
+            </div>
+
+            <div class="news-box">
+                <h3><i class="fas fa-bullhorn"></i> Latest Notifications</h3>
+                <div class="marquee-container">
+                    <marquee direction="up" scrollamount="3" onmouseover="this.stop();" onmouseout="this.start();">
+                        <ul>
+                            <li><a href="#"> <span class="new-tag">NEW</span> Semester V Results Declared</a></li>
+                            <li><a href="#"> Examination Fee Payment Deadline Extended</a></li>
+                            <li><a href="#"> Library Books Return Date: 25th Oct</a></li>
+                            <li><a href="#"> Workshop on Web Development - Register Now</a></li>
+                            <li><a href="#"> Holiday declared on Friday</a></li>
+                        </ul>
+                    </marquee>
+                </div>
+            </div>
+
+            <div class="results-box">
+                <h3><i class="fas fa-poll"></i> Quick Results</h3>
+                <ul class="link-list">
+                    <li><a href="#">B.Tech IV Sem Regular Results</a></li>
+                    <li><a href="#">B.Tech III Sem Supply Results</a></li>
+                    <li><a href="#">MBA II Sem Results</a></li>
+                    <li><a href="#">Revaluation Status</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="container stats-flex">
+            <div class="stat-item">
+                <i class="fas fa-user-graduate"></i>
+                <span class="count" data-target="5000">0</span>
+                <p>Students Enrolled</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span class="count" data-target="300">0</span>
+                <p>Faculty Members</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-book"></i>
+                <span class="count" data-target="45">0</span>
+                <p>Courses Offered</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-briefcase"></i>
+                <span class="count" data-target="95">0</span>
+                <p>Placement %</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Student Login</a></li>
+                    <li><a href="#">Faculty Login</a></li>
+                    <li><a href="#">Parent Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Library</a></li>
+                    <li><a href="#">E-Learning</a></li>
+                    <li><a href="#">Download Forms</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p>Student Information Cell</p>
+                <p>Main Block, Ground Floor</p>
+                <p>Email: helpdesk@studentinfo.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Student Information System. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
